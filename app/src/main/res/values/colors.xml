@@ -2,4 +2,9 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="kyvi_bg">#FF0F0A24</color>
+    <color name="kyvi_surface">#FF1C1440</color>
+    <color name="kyvi_purple">#FF7C3AED</color>
+    <color name="kyvi_pink">#FFEC4899</color>
+    <color name="kyvi_yellow">#FFFACC15</color>
 </resources>

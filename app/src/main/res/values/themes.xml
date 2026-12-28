@@ -1,16 +1,22 @@
 <resources>
     <!-- Base application theme. -->
-    <style name="Theme.XtMapper" parent="Theme.Material3.DynamicColors.DayNight.NoActionBar">
-        <item name="android:statusBarColor">?android:colorBackground</item>
+    <style name="Theme.XtMapper" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/kyvi_purple</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/kyvi_pink</item>
+        <item name="colorTertiary">@color/kyvi_yellow</item>
+        <item name="colorSurface">@color/kyvi_surface</item>
+        <item name="android:colorBackground">@color/kyvi_bg</item>
+        <item name="android:statusBarColor">@color/kyvi_bg</item>
     </style>
 
-    <style name="Theme.XtMapper.MainActivity" parent="Theme.XtMapper">
-        <item name="android:colorBackground">@color/black</item>
-    </style>
+    <style name="Theme.XtMapper.MainActivity" parent="Theme.XtMapper" />
 
     <style name="Theme.XtMapper.EditorUI" parent="Theme.MaterialComponents">
         <item name="android:windowIsTranslucent">true</item>
         <item name="android:windowIsFloating">false</item>
         <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="colorPrimary">@color/kyvi_purple</item>
+        <item name="colorSecondary">@color/kyvi_pink</item>
     </style>
 </resources>
